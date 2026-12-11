@@ -1,252 +1,12 @@
+
+
 \<!DOCTYPE html>
 
-\<html lang="en">
-\<head>
-\<meta charset="UTF-8">
-\<meta name="viewport" content="width=device-width, initial-scale=1.0">
+\<html lang="en"> \<head> \<meta charset="UTF-8"> \<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 \<title>Nova Phones | NovaOS\</title>
 
-\<style>
-\* {
-&#x20;   margin: 0;
-&#x20;   padding: 0;
-&#x20;   box-sizing: border-box;
-&#x20;   scroll-behavior: smooth;
-&#x20;   font-family: Arial, sans-serif;
-}
-
-body {
-&#x20;   background: #070610;
-&#x20;   color: white;
-&#x20;   overflow-x: hidden;
-}
-
-header {
-&#x20;   position: sticky;
-&#x20;   top: 0;
-&#x20;   z-index: 100;
-&#x20;   background: rgba(10,8,22,.95);
-&#x20;   backdrop-filter: blur(15px);
-&#x20;   border-bottom: 1px solid #39215f;
-&#x20;   padding: 18px 7%;
-&#x20;   display: flex;
-&#x20;   justify-content: space-between;
-&#x20;   align-items: center;
-}
-
-.logo {
-&#x20;   font-size: 25px;
-&#x20;   font-weight: bold;
-&#x20;   color: #c59aff;
-&#x20;   animation: glow 3s infinite alternate;
-}
-
-@keyframes glow {
-&#x20;   from { text-shadow: 0 0 5px #853cff; }
-&#x20;   to { text-shadow: 0 0 25px #a855ff; }
-}
-
-.creators {
-&#x20;   font-size: 12px;
-&#x20;   color: #c9b3ff;
-&#x20;   margin-top: 6px;
-&#x20;   letter-spacing: 1px;
-}
-
-nav a {
-&#x20;   text-decoration: none;
-&#x20;   color: white;
-&#x20;   margin-left: 20px;
-&#x20;   transition: .3s;
-}
-
-nav a\:hover {
-&#x20;   color: #c59aff;
-}
-
-.hero {
-&#x20;   min-height: 90vh;
-&#x20;   display: flex;
-&#x20;   flex-direction: column;
-&#x20;   justify-content: center;
-&#x20;   align-items: center;
-&#x20;   text-align: center;
-&#x20;   padding: 30px;
-&#x20;   background:
-&#x20;   linear-gradient(#08071188,#080711ee),
-&#x20;   url("[https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800](https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800)")
-&#x20;   center/cover;
-}
-
-.hero h1 {
-&#x20;   font-size: clamp(55px,10vw,110px);
-&#x20;   color: #c59aff;
-&#x20;   text-shadow: 0 0 35px #853cff;
-&#x20;   letter-spacing: 8px;
-}
-
-.hero p {
-&#x20;   color: #ddd;
-&#x20;   font-size: 19px;
-&#x20;   margin: 20px;
-&#x20;   max-width: 650px;
-&#x20;   line-height: 1.6;
-}
-
-.badge {
-&#x20;   border: 1px solid #9861e8;
-&#x20;   color: #d7bdff;
-&#x20;   padding: 9px 18px;
-&#x20;   border-radius: 30px;
-&#x20;   margin-bottom: 25px;
-&#x20;   background: #35175b66;
-}
-
-.button {
-&#x20;   display: inline-block;
-&#x20;   background: linear-gradient(120deg,#7135d8,#b05cff);
-&#x20;   color: white;
-&#x20;   padding: 15px 28px;
-&#x20;   border-radius: 12px;
-&#x20;   text-decoration: none;
-&#x20;   margin: 10px;
-&#x20;   border: 1px solid #cba7ff;
-&#x20;   transition: .3s;
-&#x20;   cursor: pointer;
-}
-
-.button\:hover {
-&#x20;   transform: translateY(-5px);
-&#x20;   box-shadow: 0 0 25px #853cff;
-}
-
-section {
-&#x20;   padding: 90px 8%;
-&#x20;   text-align: center;
-}
-
-.section-title {
-&#x20;   font-size: 38px;
-&#x20;   color: #c59aff;
-&#x20;   margin-bottom: 18px;
-}
-
-.subtitle {
-&#x20;   color: #aaa1bd;
-&#x20;   margin-bottom: 40px;
-&#x20;   line-height: 1.6;
-}
-
-.cards {
-&#x20;   display: flex;
-&#x20;   justify-content: center;
-&#x20;   flex-wrap: wrap;
-&#x20;   gap: 25px;
-}
-
-.card {
-&#x20;   width: 300px;
-&#x20;   background: linear-gradient(145deg,#19132c,#0d0a19);
-&#x20;   border: 1px solid #57358c;
-&#x20;   padding: 35px 25px;
-&#x20;   border-radius: 20px;
-&#x20;   transition: .35s;
-}
-
-.card\:hover {
-&#x20;   transform: translateY(-10px) scale(1.02);
-&#x20;   border-color: #bd8cff;
-&#x20;   box-shadow: 0 0 30px #853cff44;
-}
-
-.icon {
-&#x20;   font-size: 45px;
-&#x20;   margin-bottom: 20px;
-}
-
-.card h3 {
-&#x20;   color: #c59aff;
-&#x20;   font-size: 23px;
-&#x20;   margin-bottom: 15px;
-}
-
-.card p {
-&#x20;   color: #c5bfd3;
-&#x20;   line-height: 1.7;
-}
-
-.launch-badge {
-&#x20;   display: inline-block;
-&#x20;   color: #e6d5ff;
-&#x20;   background: #7135d8;
-&#x20;   border: 1px solid #cba7ff;
-&#x20;   border-radius: 30px;
-&#x20;   padding: 10px 18px;
-&#x20;   margin: 10px 0 20px;
-&#x20;   font-size: 13px;
-&#x20;   font-weight: bold;
-&#x20;   letter-spacing: 2px;
-&#x20;   box-shadow: 0 0 18px #853cff66;
-}
-
-.specs {
-&#x20;   display: flex;
-&#x20;   justify-content: center;
-&#x20;   flex-wrap: wrap;
-&#x20;   gap: 20px;
-}
-
-.spec {
-&#x20;   background: #151125;
-&#x20;   border: 1px solid #57358c;
-&#x20;   border-radius: 15px;
-&#x20;   padding: 25px;
-&#x20;   width: 210px;
-}
-
-.spec strong {
-&#x20;   display: block;
-&#x20;   font-size: 22px;
-&#x20;   color: #c59aff;
-&#x20;   margin-bottom: 8px;
-}
-
-.download-note {
-&#x20;   color: #c9b3ff;
-&#x20;   margin-top: 25px;
-&#x20;   line-height: 1.7;
-}
-
-footer {
-&#x20;   background: #100d20;
-&#x20;   border-top: 1px solid #39215f;
-&#x20;   padding: 40px 20px;
-&#x20;   text-align: center;
-&#x20;   color: #aaa;
-&#x20;   line-height: 2;
-}
-
-footer strong {
-&#x20;   color: #c59aff;
-}
-
-@media(max-width:700px) {
-&#x20;   header {
-&#x20;       flex-direction: column;
-&#x20;       gap: 15px;
-&#x20;   }
-
-&#x20;   nav a {
-&#x20;       margin: 6px;
-&#x20;       font-size: 13px;
-&#x20;   }
-
-&#x20;   section {
-&#x20;       padding: 65px 5%;
-&#x20;   }
-}
-\</style>
+\<style> \* {     margin: 0;     padding: 0;     box-sizing: border-box;     scroll-behavior: smooth;     font-family: Arial, sans-serif; }  body {     background: #070610;     color: white;     overflow-x: hidden; }  header {     position: sticky;     top: 0;     z-index: 100;     background: rgba(10,8,22,.95);     backdrop-filter: blur(15px);     border-bottom: 1px solid #39215f;     padding: 18px 7%;     display: flex;     justify-content: space-between;     align-items: center; }  .logo {     font-size: 25px;     font-weight: bold;     color: #c59aff;     animation: glow 3s infinite alternate; }  @keyframes glow {     from { text-shadow: 0 0 5px #853cff; }     to { text-shadow: 0 0 25px #a855ff; } }  .creators {     font-size: 12px;     color: #c9b3ff;     margin-top: 6px;     letter-spacing: 1px; }  nav a {     text-decoration: none;     color: white;     margin-left: 20px;     transition: .3s; }  nav a\:hover {     color: #c59aff; }  .hero {     min-height: 90vh;     display: flex;     flex-direction: column;     justify-content: center;     align-items: center;     text-align: center;     padding: 30px;     background:     linear-gradient(#08071188,#080711ee),     url("[https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800](https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800)")     center/cover; }  .hero h1 {     font-size: clamp(55px,10vw,110px);     color: #c59aff;     text-shadow: 0 0 35px #853cff;     letter-spacing: 8px; }  .hero p {     color: #ddd;     font-size: 19px;     margin: 20px;     max-width: 650px;     line-height: 1.6; }  .badge {     border: 1px solid #9861e8;     color: #d7bdff;     padding: 9px 18px;     border-radius: 30px;     margin-bottom: 25px;     background: #35175b66; }  .button {     display: inline-block;     background: linear-gradient(120deg,#7135d8,#b05cff);     color: white;     padding: 15px 28px;     border-radius: 12px;     text-decoration: none;     margin: 10px;     border: 1px solid #cba7ff;     transition: .3s;     cursor: pointer; }  .button\:hover {     transform: translateY(-5px);     box-shadow: 0 0 25px #853cff; }  section {     padding: 90px 8%;     text-align: center; }  .section-title {     font-size: 38px;     color: #c59aff;     margin-bottom: 18px; }  .subtitle {     color: #aaa1bd;     margin-bottom: 40px;     line-height: 1.6; }  .cards {     display: flex;     justify-content: center;     flex-wrap: wrap;     gap: 25px; }  .card {     width: 300px;     background: linear-gradient(145deg,#19132c,#0d0a19);     border: 1px solid #57358c;     padding: 35px 25px;     border-radius: 20px;     transition: .35s; }  .card\:hover {     transform: translateY(-10px) scale(1.02);     border-color: #bd8cff;     box-shadow: 0 0 30px #853cff44; }  .icon {     font-size: 45px;     margin-bottom: 20px; }  .card h3 {     color: #c59aff;     font-size: 23px;     margin-bottom: 15px; }  .card p {     color: #c5bfd3;     line-height: 1.7; }  .specs {     display: flex;     justify-content: center;     flex-wrap: wrap;     gap: 20px; }  .spec {     background: #151125;     border: 1px solid #57358c;     border-radius: 15px;     padding: 25px;     width: 210px; }  .spec strong {     display: block;     font-size: 22px;     color: #c59aff;     margin-bottom: 8px; }  .download-note {     color: #c9b3ff;     margin-top: 20px; }  footer {     background: #100d20;     border-top: 1px solid #39215f;     padding: 40px 20px;     text-align: center;     color: #aaa;     line-height: 2; }  footer strong {     color: #c59aff; }  @media(max-width:700px) {     header {         flex-direction: column;         gap: 15px;     }      nav a {         margin: 6px;         font-size: 13px;     }      section {         padding: 65px 5%;     } } \</style>
 
 \</head>
 
@@ -268,8 +28,7 @@ footer strong {
 
 \<main>
 
-\<div class="hero" id="home">
-&#x20;   \<div class="badge">✦ THE NOVA ECOSYSTEM\</div>
+\<div class="hero" id="home">     \<div class="badge">✦ THE NOVA ECOSYSTEM\</div>
 
 ```
 <h1>NOVAOS</h1>
@@ -285,7 +44,8 @@ footer strong {
 
 \</div>
 
-\<section id="os">     \<h2 class="section-title">Get NovaOS\</h2>
+\<section id="os">
+&#x20;   \<h2 class="section-title">Get NovaOS\</h2>
 
 ```
 <p class="subtitle">
@@ -309,16 +69,16 @@ footer strong {
         <div class="icon">📱</div>
         <h3>NovaOS Android</h3>
 
-        <div class="launch-badge">🌍 GLOBAL LAUNCH</div>
+        <div class="badge">🌍 GLOBAL LAUNCH</div>
 
         <p>
-            The new NovaOS Android experience is officially here.
-            Discover the Nova ecosystem.
+            Discover the new NovaOS Android experience.
+            Download the latest release.
         </p>
 
         <br>
 
-        <a href="app-debug.apk" class="button" download>
+        <a href="NovaOS-ULTRA-2.0.apk.apk" class="button" download>
             ⬇ DOWNLOAD NOVAOS
         </a>
     </div>
@@ -327,8 +87,6 @@ footer strong {
 
 <p class="download-note">
     NOVAOS ANDROID — GLOBAL LAUNCH.<br>
-    Download the latest version now.
-    <br>
     PC version coming soon.
 </p>
 ```
@@ -373,8 +131,7 @@ footer strong {
 
 \</section>
 
-\<section id="specs">
-&#x20;   \<h2 class="section-title">NovaOS Platforms\</h2>
+\<section id="specs">     \<h2 class="section-title">NovaOS Platforms\</h2>
 
 ```
 <p class="subtitle">
@@ -427,4 +184,5 @@ footer strong {
 
 \</body>
 \</html>
+
 
