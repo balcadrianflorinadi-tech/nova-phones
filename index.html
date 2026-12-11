@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova Phones | NovaOS</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080711;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #100d20;
+    border-bottom: 1px solid #34215c;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #b78aff;
+}
+
+.creators {
+    color: #d7c5ff;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #bd8cff;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background:
+    linear-gradient(#08071188,#080711ee),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600")
+    center/cover;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 85px);
+    color: #c59aff;
+    text-shadow: 0 0 30px #913cff;
+}
+
+.hero p {
+    margin: 20px;
+    font-size: 19px;
+    color: #ddd;
+}
+
+.button {
+    display: inline-block;
+    background: #853cff;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    margin: 10px;
+    transition: .3s;
+    border: 1px solid #c5a1ff;
+}
+
+.button:hover {
+    transform: translateY(-5px);
+    background: #a66aff;
+    box-shadow: 0 0 25px #853cff;
+}
+
+section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+h2 {
+    color: #c59aff;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: #151125;
+    border: 1px solid #55358a;
+    border-radius: 18px;
+    padding: 35px;
+    width: 290px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 0 25px #7136bb66;
+}
+
+.card h3 {
+    color: #c59aff;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.card p {
+    color: #c7c1d5;
+    line-height: 1.6;
+}
+
+footer {
+    background: #100d20;
+    padding: 30px;
+    text-align: center;
+    color: #aaa;
+    border-top: 1px solid #34215c;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <div class="logo">✦ NOVA PHONES</div>
+        <div class="creators">CREATORS: Adi Tech & Ianis Tech</div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#os">NovaOS</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>NOVAOS</h1>
+    <p>A new experience. One operating system. Multiple devices.</p>
+    <a href="#os" class="button">Explore NovaOS</a>
+</div>
+
+<section id="os">
+    <h2>Download NovaOS</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🖥️ NovaOS for PC</h3>
+            <p>Experience NovaOS on your Windows laptop or desktop.</p>
+            <br>
+            <span class="button">Coming Soon</span>
+        </div>
+
+        <div class="card">
+            <h3>📱 NovaOS for Android</h3>
+            <p>Take the NovaOS experience with you on your phone.</p>
+            <br>
+            <span class="button">Coming Soon</span>
+        </div>
+    </div>
+</section>
+
+<section id="features">
+    <h2>NovaOS Features</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>⚡ Performance</h3>
+            <p>A modern interface designed for a smooth experience.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 Customization</h3>
+            <p>Personalize your experience with NovaOS settings.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏪 Nova Store</h3>
+            <p>Discover applications in the NovaOS ecosystem.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Nova Phones</h2>
+    <p>Nova Phones is building the future of the NovaOS experience.</p>
+    <br>
+    <p>Created by Adi Tech & Ianis Tech.</p>
+</section>
+
+<footer>
+    © 2026 Nova Phones. All rights reserved.
+    <br><br>
+    CREATORS: Adi Tech & Ianis Tech
+</footer>
+
+</body>
+</html>
