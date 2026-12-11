@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Nova Phones | NovaOS</title>
 
 <style>
@@ -10,52 +11,61 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
     scroll-behavior: smooth;
+    font-family: Arial, sans-serif;
 }
 
 body {
-    background: #080711;
+    background: #070610;
     color: white;
+    overflow-x: hidden;
 }
 
 header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(10,8,22,.95);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #39215f;
+    padding: 18px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 22px 7%;
-    background: #100d20;
-    border-bottom: 1px solid #34215c;
-    position: sticky;
-    top: 0;
-    z-index: 10;
 }
 
 .logo {
     font-size: 25px;
     font-weight: bold;
-    color: #b78aff;
+    color: #c59aff;
+    animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 5px #853cff; }
+    to { text-shadow: 0 0 25px #a855ff; }
 }
 
 .creators {
-    color: #d7c5ff;
-    font-size: 13px;
+    font-size: 12px;
+    color: #c9b3ff;
     margin-top: 6px;
+    letter-spacing: 1px;
 }
 
 nav a {
-    color: white;
     text-decoration: none;
+    color: white;
     margin-left: 20px;
     transition: .3s;
 }
 
 nav a:hover {
-    color: #bd8cff;
+    color: #c59aff;
 }
 
 .hero {
-    min-height: 85vh;
+    min-height: 90vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -64,49 +74,67 @@ nav a:hover {
     padding: 30px;
     background:
     linear-gradient(#08071188,#080711ee),
-    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600")
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800")
     center/cover;
 }
 
 .hero h1 {
-    font-size: clamp(45px, 8vw, 85px);
+    font-size: clamp(55px,10vw,110px);
     color: #c59aff;
-    text-shadow: 0 0 30px #913cff;
+    text-shadow: 0 0 35px #853cff;
+    letter-spacing: 8px;
 }
 
 .hero p {
-    margin: 20px;
-    font-size: 19px;
     color: #ddd;
+    font-size: 19px;
+    margin: 20px;
+    max-width: 650px;
+    line-height: 1.6;
+}
+
+.badge {
+    border: 1px solid #9861e8;
+    color: #d7bdff;
+    padding: 9px 18px;
+    border-radius: 30px;
+    margin-bottom: 25px;
+    background: #35175b66;
 }
 
 .button {
     display: inline-block;
-    background: #853cff;
+    background: linear-gradient(120deg,#7135d8,#b05cff);
     color: white;
-    padding: 15px 30px;
+    padding: 15px 28px;
     border-radius: 12px;
     text-decoration: none;
     margin: 10px;
+    border: 1px solid #cba7ff;
     transition: .3s;
-    border: 1px solid #c5a1ff;
+    cursor: pointer;
 }
 
 .button:hover {
     transform: translateY(-5px);
-    background: #a66aff;
     box-shadow: 0 0 25px #853cff;
 }
 
 section {
-    padding: 80px 8%;
+    padding: 90px 8%;
     text-align: center;
 }
 
-h2 {
+.section-title {
+    font-size: 38px;
     color: #c59aff;
-    font-size: 35px;
-    margin-bottom: 25px;
+    margin-bottom: 18px;
+}
+
+.subtitle {
+    color: #aaa1bd;
+    margin-bottom: 40px;
+    line-height: 1.6;
 }
 
 .cards {
@@ -117,36 +145,74 @@ h2 {
 }
 
 .card {
-    background: #151125;
-    border: 1px solid #55358a;
-    border-radius: 18px;
-    padding: 35px;
-    width: 290px;
-    transition: .3s;
+    width: 300px;
+    background: linear-gradient(145deg,#19132c,#0d0a19);
+    border: 1px solid #57358c;
+    padding: 35px 25px;
+    border-radius: 20px;
+    transition: .35s;
 }
 
 .card:hover {
-    transform: translateY(-9px);
-    box-shadow: 0 0 25px #7136bb66;
+    transform: translateY(-10px) scale(1.02);
+    border-color: #bd8cff;
+    box-shadow: 0 0 30px #853cff44;
+}
+
+.icon {
+    font-size: 45px;
+    margin-bottom: 20px;
 }
 
 .card h3 {
     color: #c59aff;
-    margin-bottom: 15px;
     font-size: 23px;
+    margin-bottom: 15px;
 }
 
 .card p {
-    color: #c7c1d5;
-    line-height: 1.6;
+    color: #c5bfd3;
+    line-height: 1.7;
+}
+
+.specs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.spec {
+    background: #151125;
+    border: 1px solid #57358c;
+    border-radius: 15px;
+    padding: 25px;
+    width: 210px;
+}
+
+.spec strong {
+    display: block;
+    font-size: 22px;
+    color: #c59aff;
+    margin-bottom: 8px;
+}
+
+.download-note {
+    color: #c9b3ff;
+    margin-top: 20px;
 }
 
 footer {
     background: #100d20;
-    padding: 30px;
+    border-top: 1px solid #39215f;
+    padding: 40px 20px;
     text-align: center;
     color: #aaa;
-    border-top: 1px solid #34215c;
+    line-height: 2;
+}
+
+footer strong {
+    color: #c59aff;
 }
 
 @media(max-width:700px) {
@@ -156,8 +222,12 @@ footer {
     }
 
     nav a {
-        margin: 7px;
+        margin: 6px;
         font-size: 13px;
+    }
+
+    section {
+        padding: 65px 5%;
     }
 }
 </style>
@@ -175,68 +245,145 @@ footer {
         <a href="#home">Home</a>
         <a href="#os">NovaOS</a>
         <a href="#features">Features</a>
+        <a href="#specs">Specs</a>
         <a href="#about">About</a>
     </nav>
 </header>
 
+<main>
+
 <div class="hero" id="home">
+    <div class="badge">✦ THE NOVA ECOSYSTEM</div>
+
     <h1>NOVAOS</h1>
-    <p>A new experience. One operating system. Multiple devices.</p>
+
+    <p>
+        One vision. One ecosystem.
+        A new digital experience across your devices.
+    </p>
+
     <a href="#os" class="button">Explore NovaOS</a>
+    <a href="#features" class="button">Discover Features</a>
 </div>
 
 <section id="os">
-    <h2>Download NovaOS</h2>
+    <h2 class="section-title">Get NovaOS</h2>
+
+    <p class="subtitle">
+        One NovaOS vision, designed for multiple platforms.
+    </p>
 
     <div class="cards">
+
         <div class="card">
-            <h3>🖥️ NovaOS for PC</h3>
-            <p>Experience NovaOS on your Windows laptop or desktop.</p>
+            <div class="icon">🖥️</div>
+            <h3>NovaOS for PC</h3>
+            <p>
+                Explore the NovaOS desktop experience
+                on Windows laptops and computers.
+            </p>
             <br>
             <span class="button">Coming Soon</span>
         </div>
 
         <div class="card">
-            <h3>📱 NovaOS for Android</h3>
-            <p>Take the NovaOS experience with you on your phone.</p>
+            <div class="icon">📱</div>
+            <h3>NovaOS for Android</h3>
+            <p>
+                Discover the mobile NovaOS experience
+                designed for Android devices.
+            </p>
             <br>
             <span class="button">Coming Soon</span>
         </div>
+
     </div>
+
+    <p class="download-note">
+        Official installers are not available yet.
+    </p>
 </section>
 
 <section id="features">
-    <h2>NovaOS Features</h2>
+    <h2 class="section-title">Powerful Features</h2>
+
+    <p class="subtitle">
+        Discover the ideas behind the NovaOS ecosystem.
+    </p>
 
     <div class="cards">
+
         <div class="card">
-            <h3>⚡ Performance</h3>
+            <div class="icon">⚡</div>
+            <h3>Performance</h3>
             <p>A modern interface designed for a smooth experience.</p>
         </div>
 
         <div class="card">
-            <h3>🎨 Customization</h3>
+            <div class="icon">🎨</div>
+            <h3>Customization</h3>
             <p>Personalize your experience with NovaOS settings.</p>
         </div>
 
         <div class="card">
-            <h3>🏪 Nova Store</h3>
-            <p>Discover applications in the NovaOS ecosystem.</p>
+            <div class="icon">🏪</div>
+            <h3>Nova Store</h3>
+            <p>Discover the planned NovaOS application ecosystem.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌐</div>
+            <h3>Connected Ecosystem</h3>
+            <p>A shared design vision across different devices.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="specs">
+    <h2 class="section-title">NovaOS Platforms</h2>
+
+    <p class="subtitle">
+        One project, multiple device experiences.
+    </p>
+
+    <div class="specs">
+        <div class="spec">
+            <strong>PC</strong>
+            Windows platform
+        </div>
+
+        <div class="spec">
+            <strong>Android</strong>
+            Mobile platform
+        </div>
+
+        <div class="spec">
+            <strong>Nova</strong>
+            Unified design
         </div>
     </div>
 </section>
 
 <section id="about">
-    <h2>About Nova Phones</h2>
-    <p>Nova Phones is building the future of the NovaOS experience.</p>
-    <br>
-    <p>Created by Adi Tech & Ianis Tech.</p>
+    <h2 class="section-title">About Nova Phones</h2>
+
+    <p class="subtitle">
+        Nova Phones is the home of the NovaOS project.
+        Our goal is to create a recognizable digital
+        ecosystem with a unified experience.
+        <br><br>
+        Created by Adi Tech & Ianis Tech.
+    </p>
 </section>
 
+</main>
+
 <footer>
-    © 2026 Nova Phones. All rights reserved.
-    <br><br>
-    CREATORS: Adi Tech & Ianis Tech
+    <div class="logo">✦ NOVA PHONES</div>
+    <p>One ecosystem. Multiple possibilities.</p>
+    <p>CREATORS: <strong>Adi Tech & Ianis Tech</strong></p>
+    <p>© 2026 Nova Phones. All rights reserved.</p>
 </footer>
 
 </body>
